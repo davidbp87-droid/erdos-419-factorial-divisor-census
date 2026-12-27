@@ -58,3 +58,12 @@ and negative controls (r(6) = 15/8, r(16) = 4/3, r(prime) = r(4) = 2).
     gcc -O3 -o census419 census419.c -lm && nice -n 10 ./census419 100000000
 
 Not peer reviewed.
+
+## Reviewer note (2026-12-27)
+
+The Erdős Problem a Day reviewer reproduced the census to 100,000,000
+line for line. As requested, `data.csv` was regenerated on 2026-12-27
+from `census419.c` in this repository (`nice -n 10 ./census419
+100000000`); the only change from the previous file is the first line's
+label, `pi=5760226` becoming `primes_gt_sqrt=5760226`. All record rows
+are unchanged.
